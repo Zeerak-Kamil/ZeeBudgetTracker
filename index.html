@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZeeBudgetTracker</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>ZeeBudgetTracker</h1>
+    </header>
+
+    <main>
+      <section>
+        <h2 id="month_expense_header">
+          Spent So Far:
+          <p><output id="spent" form="entry_form" for="amount">0.00</output></p>
+        </h2>
+      </section>
+
+      <section>
+        <form id="entry_form">
+          <div>
+            <label for="amount">Amount</label><br />
+            <input
+              type="number"
+              id="amount"
+              name="amount"
+              min="0.01"
+              step="0.01"
+              placeholder="0.00"
+              inputmode="decimal"
+              required
+            />
+          </div>
+          <div>
+            <button type="submit">Confirm</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
