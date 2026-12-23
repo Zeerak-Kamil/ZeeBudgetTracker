@@ -4,6 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ZeeBudgetTracker</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/app.js" defer></script>
   </head>
 
   <body>
@@ -13,16 +15,14 @@
 
     <main>
       <section>
-        <h2 id="month_expense_header">
-          Spent So Far:
-          <p><output id="spent" form="entry_form" for="amount">0.00</output></p>
-        </h2>
+        <h2 id="month_expense_header">Spent So Far:</h2>
+        <p><output id="spent" form="entry_form" for="amount">0.00</output></p>
       </section>
 
       <section>
         <form id="entry_form">
           <div>
-            <label for="amount">Amount</label><br />
+            <label for="amount">Amount</label>
             <input
               type="number"
               id="amount"
@@ -38,6 +38,9 @@
             <button type="submit">Confirm</button>
           </div>
         </form>
+      </section>
+      <section>
+        <ul id="trx_hist"></ul>
       </section>
     </main>
   </body>
